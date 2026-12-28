@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LeadNetworkMedia LLC | Pay-Per-Call Network</title>
+<meta name="description" content="Pay-per-call network for U.S. publishers and advertisers. 100+ verticals, payouts up to $515 per qualified call, weekly and monthly payments.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#201928;--navy2:#2d2540;--blue:#147d8a;--violet:#3a2f52;--green:#2aa9b5;--paper:#f4f8f9;--ink:#201928;--mute:#5f5a6b;--line:#dde8ea;--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+h1,h2,h3,.logo{font-family:Sora,Inter,sans-serif;line-height:1.15;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+section{padding:88px 0}
+.btn{display:inline-block;padding:13px 24px;border-radius:10px;font-weight:600;border:2px solid transparent;cursor:pointer;font:600 15px Inter;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-p{background:linear-gradient(135deg,var(--blue),var(--violet));color:#fff}
+.btn-o{border-color:rgba(255,255,255,.35);color:#fff}
+.btn-d{background:var(--navy);color:#fff}
+.btn-l{border-color:var(--line);color:var(--ink)}
+/* nav */
+header{position:sticky;top:0;z-index:50;background:rgba(32,25,40,.96);backdrop-filter:blur(8px)}
+nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:20px}
+.logo b{background:#fff;color:var(--blue);padding:3px 9px;border-radius:8px;font-size:19px}
+.logo small{display:block;font:500 10px Inter;opacity:.7;letter-spacing:.06em;margin-top:2px}
+.links{display:flex;gap:22px;align-items:center}
+.links a{color:#d5dde2;font-size:14px;font-weight:500}
+.links a:hover{color:#fff}
+.nav-cta{display:flex;gap:10px}
+.nav-cta .btn{padding:9px 16px;font-size:14px}
+.burger{display:none;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+/* hero */
+.hero{background:radial-gradient(900px 500px at 85% 20%,#20192855,transparent),var(--navy);color:#fff;padding:84px 0 96px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.pill{display:inline-block;padding:6px 14px;border-radius:99px;background:#ffffff14;border:1px solid #ffffff26;font-size:13px;margin-bottom:22px}
+.pill i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#5fd0da;margin-right:8px}
+.hero h1{font-size:clamp(38px,5.2vw,64px);font-weight:800}
+.hero h1 span{background:linear-gradient(90deg,#5fd0da,#8fdde4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{margin:22px 0 32px;color:#cdd5dc;font-size:18px;max-width:540px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+/* payout board */
+.board{background:#ffffff0d;border:1px solid #ffffff22;border-radius:20px;padding:26px}
+.board h3{font-size:15px;font-weight:600;color:#c3d3d8;margin-bottom:18px;display:flex;justify-content:space-between}
+.board h3 em{font-style:normal;color:#5fd0da}
+.row{display:grid;grid-template-columns:128px 1fr 54px;gap:12px;align-items:center;margin:11px 0;font-size:14px}
+.bar{height:10px;border-radius:9px;background:#ffffff14;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--blue),#8fdde4);width:0;transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+.row b{text-align:right;font-family:Sora;font-size:14px}
+/* stats */
+.stats{background:var(--paper);padding:0}
+.stats .wrap{display:grid;grid-template-columns:repeat(5,1fr);transform:translateY(-38px);background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 40px -22px #20192855}
+.stat{padding:26px 18px;text-align:center;border-right:1px solid var(--line)}
+.stat:last-child{border:0}
+.stat b{display:block;font:800 28px Sora;color:var(--blue)}
+.stat span{font-size:13px;color:var(--mute)}
+/* section heads */
+.head{max-width:680px;margin-bottom:44px}
+.head h2{font-size:clamp(28px,3.6vw,42px);font-weight:800}
+.head p{color:var(--mute);margin-top:12px;font-size:17px}
+.alt{background:var(--paper)}
+/* verticals */
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chip{padding:8px 18px;border-radius:99px;border:1px solid var(--line);background:#fff;font:500 14px Inter;cursor:pointer}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.tools{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.tools input,.tools select{padding:12px 16px;border:1px solid var(--line);border-radius:10px;font:15px Inter;min-width:240px;background:#fff}
+.notice{background:#fff4e5;border:1px solid #ffd9a1;color:#7a4a00;border-radius:10px;padding:12px 16px;font-size:14px;margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(262px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.card .top{background:linear-gradient(135deg,#0f626d,#147d8a);color:#fff;padding:18px}
+.card .top small{display:inline-block;font-size:11px;background:#ffffff26;padding:2px 9px;border-radius:99px;margin-bottom:8px}
+.card .top h3{font-size:18px;font-weight:700}
+.card .pay{font:800 30px Sora;margin-top:6px}
+.card .pay s{text-decoration:none;font:500 12px Inter;opacity:.8;margin-left:4px}
+.card dl{padding:14px 18px;font-size:14px;flex:1}
+.card dl div{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.card dt{color:var(--mute)}
+.card dd{font-weight:600;text-align:right}
+.tags{display:flex;flex-wrap:wrap;gap:6px;padding:0 18px 14px}
+.tags span{font-size:12px;border:1px solid var(--line);border-radius:6px;padding:2px 8px;color:var(--mute)}
+.card .btn{margin:0 18px 18px;text-align:center;padding:11px}
+.empty{padding:30px;text-align:center;color:var(--mute);grid-column:1/-1}
+.more{margin-top:26px;padding:20px 24px;border:1px solid var(--line);border-radius:var(--r);background:#fff;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+/* cats */
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.cat{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.cat h3{font-size:17px;margin:10px 0 6px}
+.cat p{font-size:14px;color:var(--mute)}
+.cat .ic{font-size:26px}
+/* how */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s}
+.step{border-top:3px solid var(--blue);padding-top:16px;counter-increment:s}
+.step:before{content:counter(s);font:800 14px Sora;color:var(--blue)}
+.step h3{font-size:18px;margin:6px 0}
+.step p{font-size:14px;color:var(--mute)}
+/* two col */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.panel{border:1px solid var(--line);border-radius:18px;padding:34px;background:#fff}
+.panel h3{font-size:24px;margin-bottom:12px}
+.panel ul{margin:16px 0 24px 20px;color:var(--mute)}
+.panel li{margin:7px 0}
+.panel.dark{background:var(--navy);color:#fff;border-color:var(--navy)}
+.panel.dark ul{color:#cdd5dc}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.svc div{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.svc h3{font-size:18px;margin-bottom:8px}
+.svc p{font-size:14px;color:var(--mute)}
+.svc li{list-style:none;font-size:14px;color:var(--mute);padding:3px 0}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1.2fr;gap:50px;align-items:start}
+.about h2{font-size:clamp(28px,3.4vw,40px);font-weight:800}
+.about p{color:var(--mute);margin-bottom:14px}
+/* faq */
+details{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:10px;padding:0 20px}
+summary{padding:18px 0;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+summary:after{content:"+";font-size:22px;color:var(--blue)}
+details[open] summary:after{content:"–"}
+details p{padding-bottom:18px;color:var(--mute);font-size:15px}
+/* meeting + form */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px}
+.box h3{font-size:22px;margin-bottom:6px}
+.box>p{color:var(--mute);font-size:14px;margin-bottom:18px}
+.days,.slots{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.days button,.slots button{padding:9px 12px;border:1px solid var(--line);background:#fff;border-radius:9px;font:500 13px Inter;cursor:pointer}
+.days button.on,.slots button.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.slots{max-height:150px;overflow:auto}
+label{display:block;font-size:13px;font-weight:600;margin:12px 0 5px}
+.box input,.box select,.box textarea{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:9px;font:15px Inter}
+.msg{margin-top:12px;font-size:14px;color:var(--green);font-weight:600;min-height:20px}
+/* outsourcing */
+.out{background:var(--navy);color:#fff}
+.out .head p{color:#cdd5dc}
+.osv{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+.osv div{background:#ffffff0d;border:1px solid #ffffff22;border-radius:var(--r);padding:26px}
+.osv h3{font-size:18px;margin-bottom:8px}
+.osv p{font-size:14px;color:#cdd5dc}
+.out h3.sub{font-size:24px;margin:52px 0 22px}
+.out .step{border-top-color:#5fd0da}
+.out .step:before{color:#5fd0da}
+.out .step p{color:#cdd5dc}
+.crm{background:linear-gradient(135deg,var(--blue),var(--navy2));color:#fff;border-radius:20px;padding:38px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.crm h2{font-size:clamp(26px,3vw,36px);font-weight:800;margin-bottom:10px}
+.crm p{color:#dcf1f3;max-width:560px}
+.crm .btn{background:#fff;color:var(--navy)}
+/* footer */
+footer{background:var(--navy);color:#cdd5dc;padding:64px 0 28px;font-size:14px}
+.fg{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:34px;margin-bottom:36px}
+footer h4{color:#fff;font:700 14px Sora;margin-bottom:14px}
+footer li{list-style:none;margin:8px 0}
+footer a:hover{color:#fff}
+.copy{border-top:1px solid #ffffff1f;padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px}
+@media(max-width:960px){
+ .hero .wrap,.about,.two,.contact{grid-template-columns:1fr}
+ .stats .wrap{grid-template-columns:repeat(2,1fr)}
+ .stat{border-bottom:1px solid var(--line)}
+ .steps,.fg{grid-template-columns:1fr 1fr}
+ .links,.nav-cta{display:none}
+ .burger{display:block}
+ nav.open .links{display:flex;flex-direction:column;position:absolute;top:70px;left:0;right:0;background:var(--navy);padding:20px 22px;align-items:flex-start}
+ nav.open .nav-cta{display:flex;position:absolute;top:calc(70px + 330px);left:22px}
+ section{padding:64px 0}
+}
+@media(max-width:560px){.steps,.fg{grid-template-columns:1fr}.row{grid-template-columns:100px 1fr 48px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.mo{position:fixed;inset:0;background:rgba(32,25,40,.65);display:none;align-items:center;justify-content:center;padding:16px;z-index:100;overflow:auto}
+.mo.on{display:flex}.mo .box{max-width:560px;width:100%;max-height:92vh;overflow:auto;position:relative}
+.mo .x{position:absolute;right:14px;top:10px;border:0;background:none;font-size:26px;cursor:pointer;color:var(--mute)}
+.st{display:none}.st.on{display:block}.stp{font-size:12px;font-weight:700;color:var(--blue);letter-spacing:.06em;margin-bottom:6px}
+.nav2{display:flex;gap:10px;margin-top:16px}.agr{max-height:150px;overflow:auto;border:1px solid var(--line);border-radius:9px;padding:12px;font-size:13px;color:var(--mute);margin-top:8px}
+.agr li{margin:5px 0 5px 16px}.ck{display:flex;gap:8px;align-items:flex-start;font-weight:500;margin-top:12px}.ck input{width:auto!important;margin-top:3px}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap"><nav id="nav">
+ <a href="#home" class="logo"><span>LeadNetworkMedia<small>PAY PER CALL NETWORK</small></span></a>
+ <div class="links">
+  <a href="#about">About</a><a href="#offers">PPC Offers</a><a href="#services">Ad Management</a><a href="#outsourcing">Outsourcing</a><a href="#courses">Courses</a><a href="#faq">FAQ</a><a href="#careers">Careers</a><a href="#contact">Contact</a><a href="#meeting">Book a Meeting</a>
+ </div>
+ <div class="nav-cta"><a class="btn btn-p" href="#apply">Publisher Sign Up</a><a class="btn btn-o" href="#buyers">Buyer Sign Up</a><a class="btn btn-o crm-link" href="#contact">CRM Login</a></div>
+ <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">&#9776;</button>
+</nav></div>
+</header>
+
+<main id="home">
+<section class="hero">
+<div class="wrap">
+ <div>
+  <span class="pill"><i></i>Trusted pay-per-call network</span>
+  <h1>LeadNetworkMedia <span>Pay-Per-Call Network</span></h1>
+  <p>A performance-driven call marketing network built for serious publishers. We connect vetted media partners with premium U.S. advertisers across home services, insurance, travel and rental. 100+ live offers with payouts up to $515 per qualified call.</p>
+  <div class="cta"><a class="btn btn-p" href="#apply">Publisher Sign Up</a><a class="btn btn-o" href="#buyers">Buyer Sign Up</a></div>
+ </div>
+ <div class="board" aria-label="Top payouts">
+  <h3><span>Top payouts per qualified call</span><em>Live offers</em></h3>
+  <div id="board"></div>
+ </div>
+</div>
+</section>
+
+<div class="stats"><div class="wrap">
+ <div class="stat"><b>$515</b><span>Max payout</span></div>
+ <div class="stat"><b>100+</b><span>Active offers</span></div>
+ <div class="stat"><b>$50</b><span>Minimum payment</span></div>
+ <div class="stat"><b>Net 7 / Net 10</b><span>Weekly and monthly pay</span></div>
+ <div class="stat"><b>USA</b><span>Nationwide coverage</span></div>
+</div></div>
+
+<section id="offers">
+<div class="wrap">
+ <div class="head"><h2>Premium pay-per-call offers</h2><p>High-converting verticals with competitive payouts. Search the live offers, then apply to the ones that match your traffic.</p></div>
+ <div class="notice"><strong>Quality policy:</strong> zero tolerance for fraud, fake, massage, spa or IVR manipulation calls. A violation means an instant block and payment forfeiture.</div>
+ <div class="chips" id="chips"></div>
+ <div class="tools">
+  <input id="q" type="search" placeholder="Search offers..." aria-label="Search offers">
+  <select id="src" aria-label="Filter by traffic source"><option value="">All traffic sources</option></select>
+  <select id="sort" aria-label="Sort"><option value="hi">Highest payout</option><option value="lo">Lowest payout</option><option value="az">A to Z</option></select>
+ </div>
+ <div class="grid" id="grid"></div>
+ <div class="more"><span><strong>+ 90 more verticals</strong> are available to approved publishers and buyers.</span><a class="btn btn-d" href="#apply">Apply for access</a></div>
+</div>
+</section>
+
+<section class="alt" id="verticals">
+<div class="wrap">
+ <div class="head"><h2>Campaigns across every major pay-per-call category</h2><p>Our network runs offers in more than 100 verticals. Home services lead in volume, and approved partners unlock the rest.</p></div>
+ <div class="cats">
+  <div class="cat"><div class="ic">&#127968;</div><h3>Home services</h3><p>Plumbing, HVAC, roofing, electricians, water and fire damage, solar, appliance repair, pest control and more.</p></div>
+  <div class="cat"><div class="ic">&#9992;&#65039;</div><h3>Emergency travel</h3><p>High-urgency emergency and travel booking calls, including flight booking, that convert on the first ring.</p></div>
+  <div class="cat"><div class="ic">&#128663;</div><h3>Rental</h3><p>Rental-related inbound calls from motivated customers across the U.S.</p></div>
+  <div class="cat"><div class="ic">&#128737;&#65039;</div><h3>Insurance</h3><p>Insurance inbound calls for premium U.S. advertisers.</p></div>
+  <div class="cat"><div class="ic">&#10024;</div><h3>Others</h3><p>Finance, healthcare, home security and more for approved publishers and buyers.</p></div>
+ </div>
+</div>
+</section>
+
+<section id="how">
+<div class="wrap">
+ <div class="head"><h2>How the network works</h2><p>Buyers pay only for real, connected calls. Every call is tracked through Ringba with post-IVR buffering, so quality is measured before a single dollar moves.</p></div>
+ <div class="steps">
+  <div class="step"><h3>Apply</h3><p>Choose your main traffic source and submit the publisher application.</p></div>
+  <div class="step"><h3>Get approved</h3><p>Our team vets your traffic and unlocks the offers that fit.</p></div>
+  <div class="step"><h3>Send calls</h3><p>Drive inbound calls with your tracking number to the buyer.</p></div>
+  <div class="step"><h3>Get paid</h3><p>Earn per qualified call. Weekly or monthly payments, $50 minimum.</p></div>
+ </div>
+</div>
+</section>
+
+<section class="alt" id="apply">
+<div class="wrap">
+ <div class="head"><h2>Become a publisher</h2><p>Join our pay-per-call network and start sending high-intent inbound calls for home services and travel campaigns. <a href="/agreement.html" style="text-decoration:underline">Read the Master Publisher Agreement</a>.</p></div>
+ <div class="two">
+  <div class="box">
+   <h3>How will you generate calls?</h3><p>Choose your main traffic source to start the application. Required.</p>
+   <form id="pubForm">
+    <div class="days" id="traffic" role="radiogroup"></div>
+    <input id="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+    <label for="pn">Full name</label><input id="pn" required>
+    <label for="pe">Email</label><input id="pe" type="email" required>
+    <label for="pp">Phone</label><input id="pp" type="tel">
+    <label for="pw">Website or business name</label><input id="pw">
+    <label for="pm">Tell us about your traffic</label><textarea id="pm" rows="3"></textarea>
+    <p class="msg" id="pmsg"></p>
+    <button class="btn btn-p" type="submit" style="margin-top:8px">Submit application</button>
+   </form>
+  </div>
+  <div class="panel" id="buyers">
+   <h3>Buyer sign up</h3>
+   <p style="color:var(--mute)">Pay only for real, connected calls from vetted publishers sending customers who are ready to buy.</p>
+   <ul><li>No wasted ad spend on clicks that never convert</li><li>Every call tracked through Ringba</li><li>Post-IVR buffering to measure call quality</li><li>A vetted network of U.S. traffic partners</li></ul>
+   <a class="btn btn-d" href="mailto:leadnetworkmedia@gmail.com?subject=Buyer%20Sign%20Up">Request buyer access</a>
+  </div>
+ </div>
+</div>
+</section>
+
+<section id="services">
+<div class="wrap">
+ <div class="head"><h2>More from LeadNetworkMedia</h2><p>Beyond calls, we help you grow with ad management, training and custom technology.</p></div>
+ <div class="svc">
+  <div><h3>Ad management</h3><p>Campaign setup, optimization and reporting across Google Ads, Meta Ads and Bing Ads.</p></div>
+  <div id="courses"><h3>PPC courses</h3><p>Learn to run profitable pay-per-call campaigns, from tracking setup to scaling.</p></div>
+  <div><h3>CallIntell AI</h3><p>AI-powered call intelligence to review and score your inbound calls.</p></div>
+  <div><h3>AI developers</h3><ul><li>Website development</li><li>CRM development</li><li>Custom software</li><li>AI software</li><li>Business automation</li></ul></div>
+ </div>
+</div>
+</section>
+
+<section class="out" id="outsourcing">
+<div class="wrap">
+ <div class="head"><h2>Outsource with confidence</h2><p>A professional U.S.-based outsourcing partner. Bring your own team, or let us build, train and manage one for you.</p></div>
+ <div class="osv">
+  <div><h3>Inbound call center</h3><p>Trained agents who answer, qualify and transfer live callers.</p></div>
+  <div><h3>Outbound sales</h3><p>Follow-ups, lead qualification and appointment setting that books revenue.</p></div>
+  <div><h3>Customer support</h3><p>Phone, chat and email support that protects your brand.</p></div>
+  <div><h3>Appointment setting</h3><p>We fill your calendar with qualified prospects ready to talk.</p></div>
+  <div><h3>Back office and data</h3><p>CRM updates, data entry, research, QA and reporting, done accurately and on time.</p></div>
+  <div><h3>Virtual assistants</h3><p>Dedicated assistants for admin, scheduling, outreach and operations.</p></div>
+ </div>
+ <h3 class="sub">How outsourcing works</h3>
+ <div class="steps">
+  <div class="step"><h3>Discover</h3><p>We map your goals, scripts and KPIs.</p></div>
+  <div class="step"><h3>Build your team</h3><p>We recruit and assign a dedicated team.</p></div>
+  <div class="step"><h3>Train and QA</h3><p>Script training, call monitoring and coaching.</p></div>
+  <div class="step"><h3>Launch and scale</h3><p>Go live fast, then scale up or down as needed.</p></div>
+ </div>
+ <p style="margin-top:34px"><a class="btn btn-p" href="#contact">Get a custom team quote</a></p>
+</div>
+</section>
+
+<section>
+<div class="wrap"><div class="crm">
+ <div><h2>Manage everything in one place</h2><p>Live call tracking, payout reports, the offer marketplace and real-time analytics in the LeadNetworkMedia app. Already approved? Log in to see your offers, tracking numbers and earnings.</p></div>
+ <a class="btn crm-link" href="#contact">Open CRM login</a>
+</div></div>
+</section>
+
+<section class="alt" id="about">
+<div class="wrap about">
+ <div><h2>A pay-per-call network built on real calls, not clicks</h2></div>
+ <div>
+  <p>LeadNetworkMedia LLC began its digital marketing journey in 2014 and was established in the United States in 2016 with one clear purpose: to build a performance marketing network where publishers and advertisers grow together, reliably and transparently.</p>
+  <p>Today we operate a pay-per-call network spanning 100+ verticals and more than 1,100 active publishers. Buyers pay only for real, connected calls. Every call is tracked through Ringba with post-IVR buffering, so quality is measured before a single dollar moves.</p>
+  <p>For publishers, we deliver premium offers, competitive payouts and a proven history of weekly and monthly payments. For advertisers, we deliver a vetted network of traffic partners sending customers who pick up the phone ready to buy.</p>
+ </div>
+</div>
+</section>
+
+<section id="faq">
+<div class="wrap" style="max-width:860px">
+ <div class="head"><h2>Frequently asked questions</h2></div>
+ <details><summary>How does the pay-per-call network work?</summary><p>Publishers send inbound calls to advertiser offers using tracking numbers. When a call passes the buffer set for the offer (for example 120 seconds after the IVR) it counts as qualified and the publisher earns the payout.</p></details>
+ <details><summary>What makes pay-per-call better than other lead generation methods?</summary><p>You pay or earn for live, connected conversations rather than clicks or form fills, so quality is measured by call duration and outcome.</p></details>
+ <details><summary>How do publishers generate calls?</summary><p>Through Google Ads, Meta Ads, Facebook Marketplace, SEO websites, Google My Business listings, blogs and content sites, Bing Ads, display, native, YouTube and affiliate traffic.</p></details>
+ <details><summary>What are the payment terms for publishers?</summary><p>Most offers pay weekly (Net 7). Some offers pay Net 10 monthly. The minimum payment threshold is $50.</p></details>
+ <details><summary>How do I become a publisher?</summary><p>Choose your main traffic source in the application above and submit your details. Our team reviews every application.</p></details>
+ <details><summary>What tracking platforms do you support?</summary><p>Calls are tracked through Ringba with post-IVR buffering.</p></details>
+ <details><summary>What call types are not allowed?</summary><p>Fraud, fake, massage, spa or IVR manipulation calls are not allowed. A violation results in an instant block and payment forfeiture.</p></details>
+</div>
+</section>
+
+<section class="alt" id="careers">
+<div class="wrap">
+ <div class="panel dark" style="display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap">
+  <div><h3>We are hiring</h3><p style="color:#cdd5dc">Join a performance marketing team. Send your CV and the role you want.</p></div>
+  <a class="btn btn-p" href="mailto:leadnetworkmedia@gmail.com?subject=Careers">Apply for a role</a>
+ </div>
+</div>
+</section>
+
+<section id="contact">
+<div class="wrap contact">
+ <div class="box" id="meeting">
+  <h3>Book a meeting</h3><p>Talk with our team. Pick a time and you will get a Google Meet link by email. 15-minute video call. Times shown in Eastern Time.</p>
+  <div class="days" id="days"></div>
+  <div class="slots" id="slots"></div>
+  <label for="mn">Name</label><input id="mn">
+  <label for="me">Email</label><input id="me" type="email">
+  <p class="msg" id="mmsg"></p>
+  <button class="btn btn-p" id="mbtn" style="margin-top:8px">Select a time to continue</button>
+ </div>
+ <div class="box">
+  <h3>Contact us</h3><p>We reply to every message.</p>
+  <p><strong>Address</strong><br>30 N Gould St, Ste R, Sheridan, WY 82801, USA</p><br>
+  <p><strong>Phone</strong><br><a href="tel:+18889139421">+1 (888) 913-9421</a></p><br>
+  <p><strong>Email</strong><br><a href="mailto:leadnetworkmedia@gmail.com">leadnetworkmedia@gmail.com</a></p>
+ </div>
+</div>
+</section>
+<div class="mo" id="mo" role="dialog" aria-modal="true" aria-label="Publisher onboarding"><div class="box">
+<button class="x" type="button" id="mx" aria-label="Close">&times;</button>
+<form id="onb" novalidate>
+<div class="st on"><div class="stp">STEP 1 OF 3 &middot; OFFER DETAILS</div><h3>Apply for: <span id="oname"></span></h3><p>Tell us how you will promote this offer.</p>
+<label>Creatives (ads, scripts or banners)</label><textarea name="creatives" rows="3" required placeholder="Describe your creatives or paste links to them"></textarea>
+<label>Upload creatives (optional)</label><input type="file" name="creative_files" multiple accept="image/*,.pdf">
+<label>Landing page URL</label><input name="landing" type="url" required placeholder="https://">
+<label>Main traffic source</label><select name="source" required><option value="">Select</option><option>Google Ads</option><option>Meta Ads</option><option>Facebook Marketplace</option><option>SEO Website</option><option>Google My Business</option><option>Blog / Content</option><option>Other</option></select></div>
+<div class="st"><div class="stp">STEP 2 OF 3 &middot; CREATE YOUR LOGIN</div><h3>Create your profile</h3>
+<label>Full name</label><input name="name" required autocomplete="name"><label>Email (your login)</label><input name="email" type="email" required autocomplete="email">
+<label>Password (8+ characters)</label><input name="password" id="pw1" type="password" minlength="8" required autocomplete="new-password"><label>Confirm password</label><input id="pw2" type="password" minlength="8" required autocomplete="new-password"></div>
+<div class="st"><div class="stp">STEP 3 OF 3 &middot; VERIFY &amp; SIGN</div><h3>Personal details and agreement</h3>
+<label>Phone</label><input name="phone" type="tel" required><label>Home address</label><input name="address" required autocomplete="street-address">
+<label>Government ID type</label><select name="id_type" required><option value="">Select</option><option>Driver's license</option><option>Passport</option><option>State ID</option><option>National ID</option></select>
+<label>Upload government ID (photo or PDF, max 5 MB)</label><input type="file" name="id_file" id="idf" accept="image/*,.pdf" required>
+<label>Publisher agreement</label><ul class="agr"><li>I will send only real, qualified inbound calls from my own traffic.</li><li>No incentivized, coached, fake or purchased calls, and no misleading ads.</li><li>I will follow TCPA and all applicable federal and state rules.</li><li>Calls that fail the offer requirements or buffer are not payable.</li><li>Payments follow the terms shown on each offer.</li><li>LeadNetworkMedia LLC may pause traffic, hold payment or remove me for violations.</li></ul>
+<label class="ck"><input type="checkbox" id="agree" required> I have read and agree to the <a href="/agreement.html" target="_blank" rel="noopener" style="text-decoration:underline">publisher agreement</a>.</label>
+<label>Type your full name to sign</label><input name="signature" required></div>
+<p class="msg" id="omsg"></p>
+<div class="nav2"><button type="button" class="btn btn-o" id="oback" style="display:none">Back</button><button type="button" class="btn btn-p" id="onext">Continue</button></div>
+</form></div></div>
+</main>
+
+<footer>
+<div class="wrap">
+ <div class="fg">
+  <div><a href="#home" class="logo"><span>LeadNetworkMedia<small>PAY PER CALL NETWORK</small></span></a><p style="margin-top:16px">30 N Gould St, Ste R<br>Sheridan, WY 82801, USA<br>+1 (888) 913-9421<br>leadnetworkmedia@gmail.com</p></div>
+  <div><h4>Pay per call network</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About us</a></li><li><a href="#offers">PPC offers</a></li><li><a href="#courses">PPC courses</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li></ul></div>
+  <div><h4>AI developers</h4><ul><li>Website development</li><li>CRM development</li><li>Custom software</li><li>AI software</li><li>Business automation</li></ul></div>
+  <div><h4>Join our network</h4><p style="margin-bottom:14px">Join hundreds of publishers and advertisers growing their business with us.</p><a class="btn btn-p" href="#apply">Publisher Sign Up</a></div>
+ </div>
+ <div class="copy"><span>&copy; <span id="yr"></span> LeadNetworkMedia LLC. All rights reserved.</span><span>Privacy Policy &nbsp;|&nbsp; Terms of Service &nbsp;|&nbsp; <a href="/agreement.html" style="text-decoration:underline">Publisher Agreement</a></span></div>
+</div>
+</footer>
+
+<script>
+const O=[
+["Water & Fire Damage",515,"Repair & Restoration","120 sec post IVR","Weekly",["Google Ads","Meta Ads","Facebook Marketplace","SEO / Organic"]],
+["Roofers",178,"Repair & Installation","120 sec post IVR","Weekly",["Google Ads","Meta Ads","Facebook Marketplace","SEO / Organic","Native Ads","YouTube Ads"]],
+["Plumbers",150,"Repair & Installation","120 sec post IVR","Weekly",["Google Ads","Meta Ads","Facebook Marketplace","SEO / Organic"]],
+["HVAC",120,"Repair & Installation","120 sec post IVR","Weekly",["Google Ads","Meta Ads","Facebook Marketplace","SEO / Organic","Bing Ads"]],
+["Heating Contractors",96,"Repair & Installation","120 sec post IVR","Weekly",["Google Ads","Meta Ads","Facebook Marketplace","SEO / Organic","Bing Ads"]],
+["Siding Services",90,"Repair & Service","120 sec post IVR","Weekly",["Google Ads","Meta Ads","SEO / Organic","Bing Ads"]],
+["Garage Doors",77,"Repair & Installation","120 sec post IVR","Weekly",["Google Ads","Meta Ads","Facebook Marketplace","SEO / Organic"]],
+["Electricians",57,"Repair & Installation","120 sec post IVR","Weekly",["Google Ads","Meta Ads","Facebook Marketplace","SEO / Organic"]],
+["Windows Installers",56,"Repair & Installation","120 sec post IVR","Weekly",["Google Ads","Meta Ads","Facebook Marketplace","SEO / Organic","Bing Ads"]],
+["Pest Control",56,"Extermination","120 sec post IVR","Weekly",["Google Ads","Meta Ads","Facebook Marketplace","SEO / Organic","Bing Ads"]],
+["Bathroom Remodeling",54,"Remodeling","120 sec post IVR","Weekly",["Google Ads","Meta Ads","Facebook Marketplace","SEO / Organic","Bing Ads"]],
+["Solar Installation",53,"Installation","120 sec post IVR","Weekly",["Google Ads","Meta Ads","Facebook Marketplace","SEO / Organic","Bing Ads"]],
+["Appliance Repair",36,"Repair","120 sec post IVR","Weekly",["Google Ads","Meta Ads","Facebook Marketplace","SEO / Organic","Bing Ads"]],
+["Painters",34,"Painting","120 sec post IVR","Weekly",["Google Ads","Meta Ads","Facebook Marketplace","SEO / Organic","Bing Ads"]],
+["Gutters",30,"Repair & Cleaning","120 sec post IVR","Weekly",["Google Ads","Meta Ads","Facebook Marketplace","SEO / Organic","Bing Ads"]],
+["Tree Services",30,"Inbounds","120 sec post IVR","Weekly",["Facebook Marketplace","Google Ads","Meta Ads","Display Ads","Bing Ads","Affiliate / Partner"]],
+["Junk Removal",20,"Removal","120 sec post IVR","Weekly",["Google Ads","Meta Ads","Facebook Marketplace","SEO / Organic","Bing Ads"]],
+["Locksmith",20,"Inbounds","90-120 sec post IVR","Net 10",["Google Ads","Meta Ads","Facebook Marketplace","SEO / Organic","Native Ads"]],
+["Self Storage",20,"Repair & Service","120 sec post IVR","Weekly",["Google Ads","Meta Ads","SEO / Organic","Bing Ads"]],
+["Chimney Cleaning | ZIP Targeted",20,"Inbounds","120 sec post IVR","Net 10",["Google Ads","Meta Ads","Facebook Marketplace","Display Ads","YouTube Ads","Bing Ads","SEO / Organic"]],
+["Long Distance Moving",15,"Moving Services","120 sec post IVR","Weekly",["Google Ads","Meta Ads","Facebook Marketplace","SEO / Organic","Bing Ads"]],
+["Air Duct Cleaning",15,"Cleaning","100 sec post IVR","Net 10",["Google Ads","Meta Ads","Facebook Marketplace","SEO / Organic"],"fixed"],
+["Fencing Services",10,"Inbound Repair & Installation","120 sec post IVR","Weekly",["Google Ads","Meta Ads","SEO / Organic","Bing Ads","Affiliate / Partner"]]
+];
+const $=s=>document.querySelector(s);
+const esc=s=>s.replace(/&/g,"&amp;");
+/* payout board */
+$("#board").innerHTML=O.slice(0,7).map(o=>`<div class="row"><span>${esc(o[0])}</span><div class="bar"><i data-w="${Math.max(6,o[1]/515*100)}"></i></div><b>$${o[1]}</b></div>`).join("");
+requestAnimationFrame(()=>setTimeout(()=>document.querySelectorAll(".bar i").forEach(i=>i.style.width=i.dataset.w+"%"),150));
+/* offers */
+const cats=["All","Home Services","Emergency Travel","Rental","Insurance","Others"];let cat="All";
+$("#chips").innerHTML=cats.map(c=>`<button class="chip${c=="All"?" on":""}" data-c="${c}">${c}</button>`).join("");
+const srcs=[...new Set(O.flatMap(o=>o[5]))].sort();
+$("#src").innerHTML+=srcs.map(s=>`<option>${s}</option>`).join("");
+function render(){
+ const q=$("#q").value.toLowerCase(),s=$("#src").value,so=$("#sort").value;
+ let L=(cat=="All"||cat=="Home Services")?O.filter(o=>(!q||o[0].toLowerCase().includes(q))&&(!s||o[5].includes(s))):[];
+ L=[...L].sort((a,b)=>so=="hi"?b[1]-a[1]:so=="lo"?a[1]-b[1]:a[0].localeCompare(b[0]));
+ $("#grid").innerHTML=L.length?L.map(o=>`<article class="card"><div class="top"><small>HOME SERVICES</small><h3>${esc(o[0])}</h3><div class="pay">$${o[1]}<s>${o[6]=="fixed"?"fixed ":"up to "}per qualified call</s></div></div>
+ <dl><div><dt>Buffer</dt><dd>${o[3]}</dd></div><div><dt>Payment</dt><dd>${o[4]}</dd></div><div><dt>Call type</dt><dd>${esc(o[2])}</dd></div></dl>
+ <div class="tags">${o[5].map(t=>`<span>${t}</span>`).join("")}</div><button class="btn btn-d" data-apply="${esc(o[0])}">Apply now</button></article>`).join(""):`<div class="empty">${cat!="All"&&cat!="Home Services"?"Offers in this category are shared with approved publishers. Apply for access to see them.":"No offers match your search."}</div>`;
+}
+$("#chips").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;cat=b.dataset.c;document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c==b));render()};
+["#q","#src","#sort"].forEach(i=>$(i).addEventListener("input",render));render();
+/* publisher form */
+const TS=["Google Ads","Meta Ads","Facebook Marketplace","SEO Website","Google My Business","Blog / Content","Other"];let ts="";
+$("#traffic").innerHTML=TS.map(t=>`<button type="button" role="radio" aria-checked="false">${t}</button>`).join("");
+$("#traffic").onclick=e=>{const b=e.target.closest("button");if(!b)return;ts=b.textContent;document.querySelectorAll("#traffic button").forEach(x=>{x.classList.toggle("on",x==b);x.setAttribute("aria-checked",x==b)})};
+$("#pubForm").onsubmit=async e=>{e.preventDefault();const pm=$("#pmsg");
+ if(!ts){pm.style.color="#c0392b";pm.textContent="Choose your main traffic source first.";return}
+ const btn=e.target.querySelector("button[type=submit]");btn.disabled=true;pm.style.color="";pm.textContent="Sending...";
+ try{const r=await fetch("/api/apply",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({type:"publisher",traffic:ts,name:$("#pn").value,email:$("#pe").value,phone:$("#pp").value,website:$("#pw").value,about:$("#pm").value,hp:$("#hp").value})});
+  if(!r.ok)throw 0;pm.textContent="Application sent. A confirmation email with our publisher agreement is on its way to "+$("#pe").value+".";e.target.reset()}
+ catch(_){pm.style.color="#c0392b";pm.textContent="We could not send your application. Please email leadnetworkmedia@gmail.com.";btn.disabled=false;return}
+ btn.disabled=false};
+/* meeting booking */
+const D=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],M=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+let day=null,slot=null;const days=[];
+for(let i=1;days.length<7;i++){const d=new Date();d.setDate(d.getDate()+i);if(d.getDay()%6)days.push(d)}
+$("#days").innerHTML=days.map((d,i)=>`<button data-i="${i}">${D[d.getDay()]} ${d.getDate()} ${M[d.getMonth()]}</button>`).join("");
+const times=[];for(let h=10;h<17;h++)for(let m=0;m<60;m+=15)times.push((h>12?h-12:h)+":"+String(m).padStart(2,"0")+(h>=12?" PM":" AM"));
+$("#slots").innerHTML=times.map(t=>`<button>${t}</button>`).join("");
+$("#days").onclick=e=>{const b=e.target.closest("button");if(!b)return;day=days[b.dataset.i];document.querySelectorAll("#days button").forEach(x=>x.classList.toggle("on",x==b));upd()};
+$("#slots").onclick=e=>{const b=e.target.closest("button");if(!b)return;slot=b.textContent;document.querySelectorAll("#slots button").forEach(x=>x.classList.toggle("on",x==b));upd()};
+function upd(){$("#mbtn").textContent=day&&slot?`Request ${D[day.getDay()]} ${day.getDate()} ${M[day.getMonth()]} at ${slot} ET`:"Select a time to continue"}
+$("#mbtn").onclick=async()=>{const mm=$("#mmsg");
+ if(!(day&&slot)){mm.style.color="#c0392b";mm.textContent="Pick a date and a time.";return}
+ if(!$("#mn").value||!$("#me").value){mm.style.color="#c0392b";mm.textContent="Enter your name and email.";return}
+ const when=`${D[day.getDay()]} ${day.getDate()} ${M[day.getMonth()]} ${day.getFullYear()} at ${slot} Eastern Time`;
+ mm.style.color="";mm.textContent="Sending...";
+ try{const r=await fetch("/api/apply",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({type:"meeting",name:$("#mn").value,email:$("#me").value,when})});
+  if(!r.ok)throw 0;mm.textContent="Request sent. A confirmation email is on its way to "+$("#me").value+"."}
+ catch(_){mm.style.color="#c0392b";mm.textContent="We could not send your request. Please email leadnetworkmedia@gmail.com."}};
+const CRM_URL="https://leadnetworkmedia.app"; /* CRM login */
+if(CRM_URL)document.querySelectorAll(".crm-link").forEach(a=>{a.href=CRM_URL;a.target="_blank";a.rel="noopener"});
+$("#yr").textContent=new Date().getFullYear();
+document.querySelectorAll(".links a").forEach(a=>a.onclick=()=>$("#nav").classList.remove("open"));
+
+/* publisher onboarding */
+const SUBMIT_URL=""; /* TODO: paste your backend endpoint that receives the onboarding form */
+(()=>{const mo=document.getElementById("mo"),f=document.getElementById("onb"),st=[...f.querySelectorAll(".st")],nx=document.getElementById("onext"),bk=document.getElementById("oback"),ms=document.getElementById("omsg");let i=0,offer="";
+const show=n=>{i=n;st.forEach((x,k)=>x.classList.toggle("on",k==n));bk.style.display=n?"":"none";nx.textContent=n==2?"Sign & submit application":"Continue";ms.textContent="";mo.scrollTop=0};
+const err=t=>{ms.style.color="#c0392b";ms.textContent=t};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-apply]");if(!b)return;offer=b.dataset.apply;document.getElementById("oname").textContent=offer;show(0);mo.classList.add("on")});
+document.getElementById("mx").onclick=()=>mo.classList.remove("on");
+bk.onclick=()=>show(i-1);
+nx.onclick=async()=>{const bad=[...st[i].querySelectorAll("input,select,textarea")].find(x=>!x.checkValidity());
+ if(bad){bad.reportValidity();return}
+ if(i==1&&document.getElementById("pw1").value!=document.getElementById("pw2").value)return err("Passwords do not match.");
+ if(i==2&&document.getElementById("idf").files[0].size>5e6)return err("ID file is larger than 5 MB.");
+ if(i<2)return show(i+1);
+ if(!SUBMIT_URL)return err("Onboarding is not connected yet. Please email leadnetworkmedia@gmail.com.");
+ const d=new FormData(f);d.append("offer",offer);d.append("signed_at",new Date().toISOString());nx.disabled=true;
+ try{const r=await fetch(SUBMIT_URL,{method:"POST",body:d});if(!r.ok)throw 0;fetch("/api/apply",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({type:"offer",offer,name:d.get("name"),email:d.get("email")})}).catch(()=>{});ms.style.color="";ms.textContent="Application received. We will review it and email you.";nx.style.display=bk.style.display="none"}
+ catch(_){err("Could not submit. Please try again or email leadnetworkmedia@gmail.com.");nx.disabled=false}};})();
+</script>
+</body>
+</html>
